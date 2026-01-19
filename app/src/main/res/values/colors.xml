@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Default colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryBlue">#1E3A8A</color>
+    <color name="secondaryBlue">#2563EB</color>
+    <color name="accentGreen">#10B981</color>
+    <color name="accentOrange">#F59E0B</color>
+    <color name="accentRed">#EF4444</color>
+    <color name="background">#F8FAFC</color>
+
+</resources>
